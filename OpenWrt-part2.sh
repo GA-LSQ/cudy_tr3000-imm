@@ -20,7 +20,7 @@ git clone https://github.com/GA-LSQ/button.git package/luci-app-button
 git clone https://github.com/MIAOBUSI/luci-theme-vitrawrt.git package/luci-theme-vitrawrt
 git clone https://github.com/jerrykuku/luci-theme-argon.git package/luci-theme-argon
 git clone https://github.com/VizzleTF/luci-theme-footstrap.git package/luci-theme-footstrap
-git clone https://github.com/whzhni1/luci-app-harbor-file-pro package/luci-app-harbor-file-pro
+git clone -b v1.x https://github.com/whzhni1/luci-app-harbor-file-pro package/luci-app-harbor-file-pro
 git clone https://github.com/SunBK201/UA3F.git package/UA3F
 git clone https://github.com/Zesuy/UA-Mask.git package/UA-Mask
 git clone https://github.com/destan19/OpenAppFilter.git package/OpenAppFilter
