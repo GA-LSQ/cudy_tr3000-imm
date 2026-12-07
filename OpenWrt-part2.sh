@@ -24,6 +24,8 @@ git clone -b v1.x https://github.com/whzhni1/luci-app-harbor-file-pro package/lu
 git clone https://github.com/SunBK201/UA3F.git package/UA3F
 git clone https://github.com/Zesuy/UA-Mask.git package/UA-Mask
 git clone https://github.com/destan19/OpenAppFilter.git package/OpenAppFilter
+git clone https://github.com/hoobnn/luci-app-mihomo-traffic.git package/luci-app-mihomo-traffic
+git clone https://github.com/anothaDev/luci-theme-vantage.git package/luci-theme-vantage
 #git clone https://github.com/sbwml/luci-app-quickfile package/quickfile
 #git clone https://github.com/kenzok8/openwrt-clashoo.git package/openwrt-clashoo
 
