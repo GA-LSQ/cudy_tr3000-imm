@@ -1,7 +1,9 @@
 #!/bin/bash
 
 # Set default theme to luci-theme-argon
-uci set luci.main.mediaurlbase='/luci-static/argon'
+#uci set luci.main.mediaurlbase='/luci-static/argon'
+
+uci set luci.main.mediaurlbase='/luci-static/vantage'
 uci commit luci
 
 # ========== USB (eth2) ==========
@@ -43,9 +45,11 @@ uci set wireless.default_radio0.ssid='Cudy-2.4G'
 uci set wireless.radio0.htmode='HE40'
 uci set wireless.radio0.channel='auto'
 uci set wireless.radio0.noscan='1'
+uci set wireless.radio0.mu_beamformer='1'
 uci set wireless.radio1.htmode='HE160'
 uci set wireless.radio1.channel='auto'
 uci set wireless.radio1.cell_density='0'
+uci set wireless.radio1.mu_beamformer='1'
 uci set wireless.default_radio1.ssid='Cudy-5G'
 
 uci commit wireless
